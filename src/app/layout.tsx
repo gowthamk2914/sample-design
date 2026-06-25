@@ -2,8 +2,18 @@ import "./globals.css";
 import "../styles/sigma-styles.css";
 import Navbar from "@/src/components/layout/Navbar";
 import Footer from "@/src/components/layout/Footer";
+import favicon from "@/src/assets/icons/sigma logo 1.png";
+import type { Metadata } from "next";
 
 import { Poppins } from "next/font/google";
+
+export const metadata: Metadata = {
+  title: "Sigma Digitec",
+  description: "Sigma Digitec Website",
+  icons: {
+    icon: favicon.src,
+  },
+};
 
 const poppins = Poppins({
   subsets: ["latin"],

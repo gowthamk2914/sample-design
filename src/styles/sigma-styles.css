@@ -199,6 +199,7 @@ button{
 .about-grid-wrapper-left div{
     background-color: #a8dbfd;
     padding: 50px;
+    border-radius: 8px;
 }
 
 .about-grid-wrapper-left div h3{
@@ -216,6 +217,7 @@ button{
 .innovation-wrapper{
     padding: 40px;
     background-color: #a8dbfd;
+    border-radius: 8px;
 }
 
 .innovation-wrapper h3{
